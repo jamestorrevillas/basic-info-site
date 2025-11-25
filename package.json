@@ -1,0 +1,12 @@
+{
+  "name": "basic-info-site",
+  "version": "1.0.0",
+  "description": "A basic informational site using Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["nodejs", "http", "server"],
+  "author": "",
+  "license": "ISC"
+}
